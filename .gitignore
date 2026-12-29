@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+.cxx/
+.idea/
+__pycache__/
+*.prn
+local.properties
+keystore.properties
+*.jks
+_private/

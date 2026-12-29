@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Solo nella versione di sviluppo: apre il menu Stampa di Android come farebbe un'altra app. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application><activity android:name=".PrintMenuActivity" android:exported="true" />    <activity android:name=".EngineCheckActivity" android:exported="true" />
+    </application>
+</manifest>

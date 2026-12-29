@@ -1,0 +1,24 @@
+Printguin
+Copyright (C) 2026 Alexprox7
+
+Questo programma è software libero, distribuito secondo la GNU Affero General
+Public License, versione 3 o (a scelta) successive.
+This program is free software under the GNU Affero General Public License,
+version 3 or (at your option) any later version.
+
+Termine aggiuntivo secondo la sezione 7(b) della licenza: chi distribuisce questo
+programma o una versione modificata deve conservare la citazione dell'autore
+originale (Alexprox7) nei file sorgente e nella schermata "Licenze".
+Additional term under section 7(b): anyone who distributes this program or a
+modified version must preserve the attribution to the original author (Alexprox7)
+in the source files and in the "Licences" screen.
+
+Componenti di terzi, con le loro licenze / Third-party components:
+- brlaser, in native/brlaser: GNU GPL 2.0 or later (UPSTREAM.md, COPYING)
+- PDF.js, Copyright Mozilla Foundation: Apache License 2.0
+- pdf-lib, Copyright Andrew Dillon: MIT License (docs/licenze/pdf-lib-MIT.txt)
+- Mammoth, Copyright Michael Williamson: BSD 2-Clause (app/src/main/assets/web/mammoth.LICENSE)
+- brother-escl, Copyright Grzesiek Kolodziejczyk: MIT License (docs/licenze/brother-escl-MIT.txt)
+- Toner Saver, Copyright Alexprox7: MIT License (app/src/main/assets/web/toner-saver.LICENSE)
+- Zilla Slab, Atkinson Hyperlegible Next: SIL Open Font License 1.1 (docs/licenze)
+- AndroidX, Jetpack Compose, Kotlin, kotlinx.coroutines: Apache License 2.0

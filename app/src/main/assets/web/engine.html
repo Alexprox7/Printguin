@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Nessuna rete: tutto arriva dall'app (doc/Web.kt). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self' blob:; connect-src 'self'; img-src data: blob:; style-src 'unsafe-inline'; font-src data: blob:">
+<style>
+@page { margin: 20mm }
+body { font: 11pt/1.4 sans-serif; margin: 0; color: #000 }
+table { border-collapse: collapse; max-width: 100% } td, th { border: .5pt solid #000; padding: 2pt 5pt; vertical-align: top }
+td > p, th > p { margin: 0 } img { max-width: 100%; height: auto } tr, img { break-inside: avoid } h1, h2, h3 { break-after: avoid } a { color: inherit }
+</style>
+<body><script src="pdf.min.js"></script><script src="pdf-lib.min.js"></script><script src="mammoth.browser.min.js"></script><script src="detect.js"></script><script src="layout.js"></script><script src="export.js"></script><script src="engine.js"></script></body>
