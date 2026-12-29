@@ -13,6 +13,11 @@ Additional term under section 7(b): anyone who distributes this program or a
 modified version must preserve the attribution to the original author (Alexprox7)
 in the source files and in the "Licences" screen.
 
+Nome, logo e immagini di Printguin non sono coperti da questa licenza: tutti i
+diritti riservati, alle condizioni di BRANDING.md.
+The name, logo and images of Printguin are not covered by this licence: all rights
+reserved, on the terms in BRANDING.md.
+
 Componenti di terzi, con le loro licenze / Third-party components:
 - brlaser, in native/brlaser: GNU GPL 2.0 or later (UPSTREAM.md, COPYING)
 - PDF.js, Copyright Mozilla Foundation: Apache License 2.0

@@ -127,7 +127,8 @@
     <string name="notifications_why">Servono per rivedere e firmare i documenti che arrivano dal menu Stampa delle altre app.</string>
     <string name="network_note">L\'app usa la rete solo per parlare con la stampante. I documenti non vengono caricati su Internet.</string>
     <string name="this_app">Questa app</string>
-    <string name="license_app">Copyright Alexprox7. Software libero, licenza GNU AGPL versione 3 o successive. Chi la ridistribuisce deve conservare la citazione dell\'autore.</string>
+    <string name="license_app">Copyright Alexprox7. Software libero, licenza GNU AGPL versione 3 o successive. Chi la ridistribuisce deve conservare la citazione dell\'autore. Il nome Printguin, il logo e le immagini sono riservati.</string>
+    <string name="source_code">Codice sorgente su GitHub</string>
     <string name="license_brlaser">Driver per le laser Brother di Peter De Wachter e collaboratori, versione mantenuta da Owl-Maintain. Licenza GNU GPL versione 2 o successive.</string>
     <string name="license_zilla">Copyright 2017 The Mozilla Foundation. Licenza SIL Open Font 1.1.</string>
     <string name="license_atkinson">Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors. Licenza SIL Open Font 1.1.</string>

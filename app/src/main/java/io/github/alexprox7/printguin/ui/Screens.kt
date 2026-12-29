@@ -50,6 +50,7 @@ import kotlin.math.roundToInt
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import androidx.compose.ui.platform.LocalUriHandler
 
 /** Tutto ciò che una schermata mostra e può chiedere: così si prova senza telefono. */
 class PrepareState(
@@ -560,5 +561,8 @@ fun LicensesScreen(onBack: () -> Unit) = Page(str(R.string.licenses), onBack) {
             str(R.string.androidx) to str(R.string.license_androidx),
             str(R.string.kotlin) to str(R.string.license_kotlin),
         )) Column { Text(t, fontWeight = FontWeight.Bold); Text(d) }
+        val browser = LocalUriHandler.current
+        // Senza un browser openUri lancia un'eccezione.
+        LinkLine(str(R.string.source_code)) { runCatching { browser.openUri("https://github.com/Alexprox7/Printguin") } }
     }
 }

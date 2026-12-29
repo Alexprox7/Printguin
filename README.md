@@ -146,8 +146,8 @@ typefaces Zilla Slab and Atkinson Hyperlegible Next. The full list is in [NOTICE
 ## Licence
 
 [GNU AGPL 3.0 or later](LICENSE). You can use, study, change and share it; if you distribute a modified version, share its code under the
-same licence and keep the credit to the original author ([NOTICE](NOTICE)). The name Printguin and the penguin logo are not part of the
-licence: give your version its own.
+same licence and keep the credit to the original author ([NOTICE](NOTICE)). The name Printguin, the penguin logo and the images are
+not part of the licence: [give your version its own](BRANDING.md).
 
 Printguin is an independent project, not affiliated with Brother or any other manufacturer. Product names belong to their owners and are
 only used to say what works with what.

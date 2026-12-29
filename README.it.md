@@ -136,8 +136,8 @@ caratteri Zilla Slab e Atkinson Hyperlegible Next. L'elenco completo è in [NOTI
 ## Licenza
 
 [GNU AGPL 3.0 o successive](LICENSE). Puoi usarla, studiarla, modificarla e condividerla; se distribuisci una versione modificata, pubblicane
-il codice con la stessa licenza e conserva la citazione dell'autore originale ([NOTICE](NOTICE)). Il nome Printguin e il logo del pinguino
-non fanno parte della licenza: dai alla tua versione i suoi.
+il codice con la stessa licenza e conserva la citazione dell'autore originale ([NOTICE](NOTICE)). Il nome Printguin, il logo del pinguino e le
+immagini non fanno parte della licenza: [dai alla tua versione i suoi](BRANDING.md#italiano).
 
 Printguin è un progetto indipendente, non affiliato a Brother né ad altri produttori. I nomi dei prodotti appartengono ai rispettivi
 proprietari e servono solo a dire cosa funziona con cosa.
