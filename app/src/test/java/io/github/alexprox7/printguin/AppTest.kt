@@ -18,7 +18,7 @@ class AppTest {
     @Test fun `senza stampante spiega come collegarla`() {
         ui.onNodeWithText("Nessuna stampante").performClick()
         ui.onNodeWithText("Collega la stampante").assertExists(); ui.onNodeWithText("Chiudi").performClick()
-        ui.onNodeWithText("Licenze").performScrollTo().performClick(); ui.onNodeWithText("brlaser").assertExists()
+        ui.onNodeWithText("Licenze e privacy").performScrollTo().performClick(); ui.onNodeWithText("brlaser").assertExists()
     }
 
     @Test fun `un intent con un percorso estraneo viene ignorato`() {

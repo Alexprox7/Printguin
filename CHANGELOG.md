@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-29)
+
+- Links to the privacy policy and the source code in *Licences and privacy*.
+
 ## 1.0.0 (2026-12-29)
 
 First public version.

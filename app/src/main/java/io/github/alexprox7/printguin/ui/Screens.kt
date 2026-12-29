@@ -563,6 +563,8 @@ fun LicensesScreen(onBack: () -> Unit) = Page(str(R.string.licenses), onBack) {
         )) Column { Text(t, fontWeight = FontWeight.Bold); Text(d) }
         val browser = LocalUriHandler.current
         // Senza un browser openUri lancia un'eccezione.
-        LinkLine(str(R.string.source_code)) { runCatching { browser.openUri("https://github.com/Alexprox7/Printguin") } }
+        val site = "https://github.com/Alexprox7/Printguin"
+        LinkLine(str(R.string.privacy)) { runCatching { browser.openUri("$site/blob/main/docs/PRIVACY.md") } }
+        LinkLine(str(R.string.source_code)) { runCatching { browser.openUri(site) } }
     }
 }

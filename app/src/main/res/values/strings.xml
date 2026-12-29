@@ -44,7 +44,7 @@
     <string name="a_document">A document</string>
     <string name="document_kinds">PDF, Word, photos or text</string>
     <string name="printer">Printer</string>
-    <string name="licenses">Licences</string>
+    <string name="licenses">Licences and privacy</string>
     <string name="previous_page">Previous page</string>
     <string name="next_page">Next page</string>
     <string name="rotate">Rotate</string>
@@ -129,6 +129,7 @@
     <string name="network_note">The app uses the network only to talk to the printer. Documents are not uploaded to the Internet.</string>
     <string name="this_app">This app</string>
     <string name="license_app">Copyright Alexprox7. Free software, GNU AGPL licence version 3 or later. Anyone who redistributes it must keep the author\'s attribution. The name Printguin, the logo and the images are reserved.</string>
+    <string name="privacy">Privacy policy</string>
     <string name="source_code">Source code on GitHub</string>
     <string name="license_brlaser">Driver for Brother laser printers by Peter De Wachter and contributors, version maintained by Owl-Maintain. GNU GPL licence version 2 or later.</string>
     <string name="license_zilla">Copyright 2017 The Mozilla Foundation. SIL Open Font License 1.1.</string>
