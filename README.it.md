@@ -86,7 +86,23 @@ Parla italiano e inglese.
 **[Printguin.apk](https://github.com/Alexprox7/Printguin/releases/latest/download/Printguin.apk)**: Android 8 o successivo, circa 3 MB.
 Android chiede di permettere l'installazione di app dal browser: è normale per le app fuori dal Play Store.
 
-La versione per Google Play è in arrivo.
+## Aiutami a provarla su Google Play
+
+Printguin sta per arrivare su Google Play. Prima della pubblicazione Google chiede che almeno 12 persone tengano la versione di prova per 14
+giorni di fila. Se hai un telefono con Android 8 o successivo puoi essere una di loro, anche senza stampante:
+
+1. Apri il [gruppo dei tester](https://groups.google.com/g/opengamepad-testers/about), accedi con l'account Google che usi nel Play Store di
+   quel telefono e tocca *Iscriviti al gruppo*. Porta il nome dell'altra mia app, OpenGamepad: se sei già iscritto per quella, passa al
+   punto 2. Serve solo per entrare nelle prove: i membri non si vedono e non si scrivono tra loro, e il tuo indirizzo lo vedo solo io.
+2. Apri la [pagina della prova](https://play.google.com/apps/testing/io.github.alexprox7.printguin) con lo stesso account, tocca *Diventa un
+   tester* e installa l'app. Se dice che l'app non è disponibile, controlla che la pagina sia aperta con l'account iscritto al gruppo; se lo
+   è, a Google serve qualche ora: riprova più tardi.
+3. Usala, resta nella prova per almeno 14 giorni e dimmi il modello della tua stampante e che cosa non funziona: qui nelle
+   [issue](https://github.com/Alexprox7/Printguin/issues), che sono pubbliche, oppure a
+   [alex.dimauro.work@gmail.com](mailto:alex.dimauro.work@gmail.com?subject=Prova%20di%20Printguin).
+
+Usi già la versione di GitHub? Le due non si installano una sopra l'altra, e disinstallando si perdono le scansioni conservate nell'app e le
+impostazioni. Prima salva o condividi le scansioni che ti servono, poi disinstalla e installa la versione di Play.
 
 ## Per cominciare
 
