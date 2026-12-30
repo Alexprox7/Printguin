@@ -15,6 +15,7 @@
 
 <p align="center">
   <a href="#will-it-work-with-my-printer"><b>Will it work with my printer?</b></a> ·
+  <a href="#help-test-it-on-google-play"><b>Test it on Google Play</b></a> ·
   <a href="#getting-started">Getting started</a> ·
   <a href="#support-the-project">Support</a> ·
   <a href="README.it.md">Italiano</a> ·

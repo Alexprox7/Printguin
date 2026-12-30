@@ -15,6 +15,7 @@
 
 <p align="center">
   <a href="#funziona-con-la-mia-stampante"><b>Funziona con la mia stampante?</b></a> ·
+  <a href="#aiutami-a-provarla-su-google-play"><b>Provala su Google Play</b></a> ·
   <a href="#per-cominciare">Per cominciare</a> ·
   <a href="#sostieni-il-progetto">Sostieni</a> ·
   <a href="README.md">English</a> ·
